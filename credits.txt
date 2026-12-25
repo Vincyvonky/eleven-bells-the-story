@@ -1,0 +1,28 @@
+Eleven Bells: third-party work used in this game
+
+From KhronosGroup/glTF-Sample-Assets (simplified, textures reduced, materials re-lit):
+  SheenWoodLeatherSofa      (c) 2024 Darmstadt Graphics Group GmbH, CC BY 4.0, improvements by Eric Chadwick; original by Fran Calvente, CC0
+  LightsPunctualLamp        (c) 2021 DGG, CC BY 4.0
+  DiffuseTransmissionPlant  (c) 2024 Darmstadt Graphics Group GmbH, CC BY 4.0, by Eric Chadwick; original by Rico Cilliers, CC0
+  ChairDamaskPurplegold     (c) 2021 Wayfair, CC BY 4.0, by Eric Chadwick (also source of the damask and oak grain textures)
+  AnisotropyBarnLamp        (c) 2023 Wayfair LLC, CC BY 4.0, by Eric Chadwick
+  SpecularSilkPouf          (c) 2023 Wayfair LLC, CC BY 4.0, by Eric Chadwick
+  Corset                    (c) 2017 UX3D, CC0
+  DiffuseTransmissionTeacup Poly Haven and Eric Chadwick, CC0
+  GlassVaseFlowers          Eric Chadwick and Rico Cilliers, CC0
+From BabylonJS/Assets: textures/woodAlbedo.png, CC BY 4.0 (basis of the dark wood)
+Her movement: recordings from the CMU Graphics Lab Motion Capture Database (mocap.cs.cmu.edu), created with funding from NSF EIA-0196217,
+  BVH conversion by B. Hahne, from una-dinosauria/cmu-mocap; fitted to her skeleton, looped and smoothed (takes 77_29, 77_31, 77_34, 104_42, 120_22, 133_02, 137_32)
+N8AO by N8python, CC0. three.js, MIT.
+Voice: Piper with the Kathleen voice, CC0.
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Head scan (its later face, the portraits): "Infinite, 3D Head Scan" by Lee Perry-Smith, CC BY 3.0, based on a work at www.triplegangers.com; from mrdoob/three.js examples; simplified, cut and re-coloured
+  CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+Skull: ScatteringSkull, CC0, from KhronosGroup/glTF-Sample-Assets, simplified
+Death and fire sounds (gore.mp3): made from recordings in CC-Sounds, github.com/Fris0uman/CDDA-Soundpacks, CC BY-SA 4.0. Cut, layered, re-pitched and
+  mixed with sounds of our own. gore.mp3 is shared under the same licence: https://creativecommons.org/licenses/by-sa/4.0/
+  From freesound.org, CC BY 4.0: tim.kahn (631835), phantastonia (273152), alex36917 (585604), AderuMoro (213295)
+  CC BY 3.0: SilverIllusionist (470587), original_sound (376818), Aris621 (435238, 478145), EminYILDIRIM (554284), LittleRobotSoundFactory (270478, 316208),
+    -sihiL (213848), kwahmah_02 (269295), Glaneur de sons (34172)   CC BY: Audionautics (133968)
+  CC0: magnuswaker, MrPokephile, PaulMorek, Nox_Sound, FlatHill, eardeer, dmoran87, carmsie, Legnalegna55, Reitanna, bananplyte, tonsil5, FuzzyTuesday, mazlyn,
+    orangesheepdog, qubodup, Mixedupmoviestuff, Podcapocalipsis, super8ude, FiveBrosStopMosYT, deleted_user_7146007
